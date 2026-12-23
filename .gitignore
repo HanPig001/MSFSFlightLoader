@@ -1,0 +1,29 @@
+# Build outputs
+bin/
+obj/
+out/
+dist/
+publish/
+
+# IDE / Editor
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Runtime logs & local cache
+logs/
+*.jsonl
+!src/MSFSFlightLoader.Tests/Fixtures/*.jsonl
+
+# Microsoft proprietary SimConnect binaries (do not commit to Git)
+SimConnect.dll
+Microsoft.FlightSimulator.SimConnect.dll
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
