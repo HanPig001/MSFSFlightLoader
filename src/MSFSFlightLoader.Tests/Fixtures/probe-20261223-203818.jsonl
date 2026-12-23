@@ -1,0 +1,289 @@
+{"utc":"2026-12-23T12:38:18.4496752+00:00","local":"20:38:18.447","elapsedMs":9,"category":"Init","name":"LibraryLoaded","details":"Path=\u0027D:\\MSFS 2024 SDK\\SimConnect SDK\\lib\\SimConnect.dll\u0027, OfficialSdk=True, HasFlowApi=True"}
+{"utc":"2026-12-23T12:38:18.4766966+00:00","local":"20:38:18.476","elapsedMs":38,"category":"Connection","name":"Waiting","details":"Waiting for Microsoft Flight Simulator 2024 SimConnect server..."}
+{"utc":"2026-12-23T12:43:58.8987849+00:00","local":"20:43:58.898","elapsedMs":340460,"category":"Connection","name":"OpenCallSucceeded","details":"Handle=0x208801D3D80, Dll=D:\\MSFS 2024 SDK\\SimConnect SDK\\lib\\SimConnect.dll, HasFlowApi=True"}
+{"utc":"2026-12-23T12:43:58.9067206+00:00","local":"20:43:58.906","elapsedMs":340468,"category":"Subscribe","name":"SystemEvent:FlightLoaded","details":"EventId=1001, HR=0x00000000"}
+{"utc":"2026-12-23T12:43:58.9109876+00:00","local":"20:43:58.910","elapsedMs":340472,"category":"Subscribe","name":"SystemEvent:AircraftLoaded","details":"EventId=1002, HR=0x00000000"}
+{"utc":"2026-12-23T12:43:58.9186809+00:00","local":"20:43:58.918","elapsedMs":340480,"category":"Subscribe","name":"SystemEvent:Sim","details":"EventId=1003, HR=0x00000000"}
+{"utc":"2026-12-23T12:43:58.9197874+00:00","local":"20:43:58.919","elapsedMs":340481,"category":"Subscribe","name":"SystemEvent:View","details":"EventId=1004, HR=0x00000000"}
+{"utc":"2026-12-23T12:43:58.9200974+00:00","local":"20:43:58.920","elapsedMs":340481,"category":"Subscribe","name":"SystemEvent:SimStart","details":"EventId=1005, HR=0x00000000"}
+{"utc":"2026-12-23T12:43:58.9203489+00:00","local":"20:43:58.920","elapsedMs":340482,"category":"Subscribe","name":"SystemEvent:SimStop","details":"EventId=1006, HR=0x00000000"}
+{"utc":"2026-12-23T12:43:58.9216345+00:00","local":"20:43:58.921","elapsedMs":340483,"category":"Subscribe","name":"SystemEvent:Pause_EX1","details":"EventId=1007, HR=0x00000000"}
+{"utc":"2026-12-23T12:43:58.926088+00:00","local":"20:43:58.925","elapsedMs":340487,"category":"Subscribe","name":"FlowAPI","details":"SimConnect_SubscribeToFlowEvent OK (HR=0x00000000)"}
+{"utc":"2026-12-23T12:43:58.928397+00:00","local":"20:43:58.928","elapsedMs":340490,"category":"Request","name":"SystemState:FlightLoaded","details":"ReqId=2001, HR=0x00000000"}
+{"utc":"2026-12-23T12:43:58.9288727+00:00","local":"20:43:58.928","elapsedMs":340490,"category":"Request","name":"SystemState:AircraftLoaded","details":"ReqId=2002, HR=0x00000000"}
+{"utc":"2026-12-23T12:43:58.9300771+00:00","local":"20:43:58.930","elapsedMs":340491,"category":"Request","name":"SystemState:Sim","details":"ReqId=2003, HR=0x00000000"}
+{"utc":"2026-12-23T12:43:58.931898+00:00","local":"20:43:58.931","elapsedMs":340493,"category":"Subscribe","name":"TelemetryData","details":"HR=0x00000000"}
+{"utc":"2026-12-23T12:44:53.6983012+00:00","local":"20:44:53.698","elapsedMs":395260,"category":"SimConnect","name":"OPEN","details":"App=\u0027SunRise\u0027 v12.2 (build 282174.999), SC v12.2.0.0"}
+{"utc":"2026-12-23T12:44:53.7017491+00:00","local":"20:44:53.701","elapsedMs":395263,"category":"SystemEvent","name":"Sim","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:44:53.7020185+00:00","local":"20:44:53.702","elapsedMs":395263,"category":"SystemEvent","name":"View","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:44:53.7020907+00:00","local":"20:44:53.702","elapsedMs":395263,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:44:53.7055343+00:00","local":"20:44:53.705","elapsedMs":395267,"category":"SystemState","name":"Sim","details":"Int=1, Float=0.000, Str=\u0027\u0027"}
+{"utc":"2026-12-23T12:44:53.9862492+00:00","local":"20:44:53.986","elapsedMs":395548,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:44:59.5724177+00:00","local":"20:44:59.572","elapsedMs":401134,"category":"SystemEvent","name":"SimStop","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:44:59.5728237+00:00","local":"20:44:59.572","elapsedMs":401134,"category":"SystemEvent","name":"Sim","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:44:59.6070953+00:00","local":"20:44:59.607","elapsedMs":401168,"category":"Telemetry","name":"TelemetryChange","details":"Cam=0, SimTime=0.000 (adv=False), Disabled=False, Ground=True, Lat=-0.0000, Lon=90.0003, Title=\u0027A350-900 (Default Cabin)\u0027"}
+{"utc":"2026-12-23T12:44:59.634466+00:00","local":"20:44:59.634","elapsedMs":401196,"category":"FlowEvent","name":"TeleportStart","details":"FltPath=\u0027\u0027"}
+{"utc":"2026-12-23T12:44:59.634759+00:00","local":"20:44:59.634","elapsedMs":401196,"category":"FlowEvent","name":"TeleportDone","details":"FltPath=\u0027\u0027"}
+{"utc":"2026-12-23T12:44:59.6349076+00:00","local":"20:44:59.634","elapsedMs":401196,"category":"SystemEvent","name":"PauseEx1","details":"Data=9 (0x9)"}
+{"utc":"2026-12-23T12:44:59.8214768+00:00","local":"20:44:59.820","elapsedMs":401382,"category":"SystemEvent","name":"SimStart","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:44:59.823975+00:00","local":"20:44:59.823","elapsedMs":401385,"category":"SystemEvent","name":"Sim","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:44:59.8518261+00:00","local":"20:44:59.851","elapsedMs":401413,"category":"Telemetry","name":"TelemetryChange","details":"Cam=11, SimTime=0.000 (adv=False), Disabled=False, Ground=True, Lat=-0.0000, Lon=90.0003, Title=\u0027A350-900 (Default Cabin)\u0027"}
+{"utc":"2026-12-23T12:45:02.9165551+00:00","local":"20:45:02.916","elapsedMs":404478,"category":"Telemetry","name":"TelemetryHeartbeat","details":"Cam=11, SimTime=0.000 (adv=False), Disabled=False, Ground=True, Lat=-0.0000, Lon=90.0003, Title=\u0027A350-900 (Default Cabin)\u0027"}
+{"utc":"2026-12-23T12:45:03.8498168+00:00","local":"20:45:03.849","elapsedMs":405411,"category":"SystemEvent","name":"PauseEx1","details":"Data=8 (0x8)"}
+{"utc":"2026-12-23T12:45:04.1907945+00:00","local":"20:45:04.189","elapsedMs":405751,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:04.2231534+00:00","local":"20:45:04.223","elapsedMs":405784,"category":"Telemetry","name":"TelemetryChange","details":"Cam=11, SimTime=0.214 (adv=True), Disabled=False, Ground=True, Lat=-0.0000, Lon=90.0003, Title=\u0027A350-900 (Default Cabin)\u0027"}
+{"utc":"2026-12-23T12:45:05.3997488+00:00","local":"20:45:05.399","elapsedMs":406961,"category":"Telemetry","name":"TelemetryChange","details":"Cam=32, SimTime=1.174 (adv=True), Disabled=False, Ground=True, Lat=-0.0000, Lon=90.0003, Title=\u0027A350-900 (Default Cabin)\u0027"}
+{"utc":"2026-12-23T12:45:05.954928+00:00","local":"20:45:05.954","elapsedMs":407516,"category":"SystemState","name":"AircraftLoaded","details":"Int=0, Float=0.000, Str=\u0027SimObjects\\Airplanes\\a350\\presets\\inibuilds\\a350-900_default_cabin\\config\\aircraft.CFG\u0027"}
+{"utc":"2026-12-23T12:45:05.9576387+00:00","local":"20:45:05.957","elapsedMs":407519,"category":"SystemEventFilename","name":"AircraftLoaded","details":"File=\u0027c:\\msfs2024\\packages\\community\\community\\inibuilds-aircraft-a350\\simobjects\\airplanes\\a350\\presets\\inibuilds\\a350-900_default_cabin\\config\\aircraft.cfg\u0027, Flags=0x0"}
+{"utc":"2026-12-23T12:45:06.2023759+00:00","local":"20:45:06.202","elapsedMs":407764,"category":"SystemEvent","name":"PauseEx1","details":"Data=8 (0x8)"}
+{"utc":"2026-12-23T12:45:06.3559266+00:00","local":"20:45:06.355","elapsedMs":407917,"category":"Telemetry","name":"TelemetryChange","details":"Cam=32, SimTime=1.898 (adv=False), Disabled=False, Ground=True, Lat=-0.0000, Lon=90.0003, Title=\u0027A350-900 (Default Cabin)\u0027"}
+{"utc":"2026-12-23T12:45:09.4238936+00:00","local":"20:45:09.423","elapsedMs":410985,"category":"Telemetry","name":"TelemetryHeartbeat","details":"Cam=32, SimTime=1.898 (adv=False), Disabled=False, Ground=True, Lat=-0.0000, Lon=90.0003, Title=\u0027A350-900 (Default Cabin)\u0027"}
+{"utc":"2026-12-23T12:45:10.597281+00:00","local":"20:45:10.597","elapsedMs":412159,"category":"Telemetry","name":"TelemetryChange","details":"Cam=35, SimTime=1.898 (adv=False), Disabled=False, Ground=True, Lat=-0.0000, Lon=90.0003, Title=\u0027A350-900 (Default Cabin)\u0027"}
+{"utc":"2026-12-23T12:45:11.0297495+00:00","local":"20:45:11.029","elapsedMs":412591,"category":"Telemetry","name":"TelemetryChange","details":"Cam=12, SimTime=1.898 (adv=False), Disabled=False, Ground=True, Lat=-0.0000, Lon=90.0003, Title=\u0027A350-900 (Default Cabin)\u0027"}
+{"utc":"2026-12-23T12:45:11.0389613+00:00","local":"20:45:11.038","elapsedMs":412600,"category":"Input","name":"LeftClick","details":"Zone=OTHER, Norm=(0.501,0.992), Screen=(802,992), Win=1600x1000"}
+{"utc":"2026-12-23T12:45:11.7066939+00:00","local":"20:45:11.706","elapsedMs":413268,"category":"Input","name":"LeftClick","details":"Zone=OTHER, Norm=(0.232,0.514), Screen=(371,514), Win=1600x1000"}
+{"utc":"2026-12-23T12:45:12.2123519+00:00","local":"20:45:12.212","elapsedMs":413774,"category":"SystemEvent","name":"SimStop","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:12.2125784+00:00","local":"20:45:12.212","elapsedMs":413774,"category":"SystemEvent","name":"Sim","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:12.3058131+00:00","local":"20:45:12.305","elapsedMs":413867,"category":"FlowEvent","name":"TeleportStart","details":"FltPath=\u0027\u0027"}
+{"utc":"2026-12-23T12:45:12.306027+00:00","local":"20:45:12.306","elapsedMs":413867,"category":"FlowEvent","name":"TeleportDone","details":"FltPath=\u0027\u0027"}
+{"utc":"2026-12-23T12:45:12.5862098+00:00","local":"20:45:12.586","elapsedMs":414148,"category":"Telemetry","name":"TelemetryChange","details":"Cam=12, SimTime=0.000 (adv=False), Disabled=False, Ground=True, Lat=47.5189, Lon=-122.2945, Title=\u0027A350-900 (Default Cabin)\u0027"}
+{"utc":"2026-12-23T12:45:12.7726176+00:00","local":"20:45:12.772","elapsedMs":414334,"category":"SystemEvent","name":"SimStart","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:12.7728204+00:00","local":"20:45:12.772","elapsedMs":414334,"category":"SystemEvent","name":"Sim","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:13.1747506+00:00","local":"20:45:13.174","elapsedMs":414736,"category":"SystemEventFilename","name":"AircraftLoaded","details":"File=\u0027c:\\msfs2024\\packages\\community\\community\\inibuilds-aircraft-a350\\simobjects\\airplanes\\a350\\presets\\inibuilds\\a350-900_default_cabin\\config\\aircraft.cfg\u0027, Flags=0x0"}
+{"utc":"2026-12-23T12:45:13.2054964+00:00","local":"20:45:13.205","elapsedMs":414767,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:13.269763+00:00","local":"20:45:13.269","elapsedMs":414831,"category":"Telemetry","name":"TelemetryChange","details":"Cam=12, SimTime=0.152 (adv=True), Disabled=False, Ground=True, Lat=47.5189, Lon=-122.2945, Title=\u0027A350-900 (Default Cabin)\u0027"}
+{"utc":"2026-12-23T12:45:15.3166445+00:00","local":"20:45:15.316","elapsedMs":416878,"category":"SystemEvent","name":"SimStop","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:15.3168036+00:00","local":"20:45:15.316","elapsedMs":416878,"category":"SystemEvent","name":"Sim","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:15.3779994+00:00","local":"20:45:15.377","elapsedMs":416939,"category":"FlowEvent","name":"TeleportStart","details":"FltPath=\u0027\u0027"}
+{"utc":"2026-12-23T12:45:15.3782057+00:00","local":"20:45:15.378","elapsedMs":416940,"category":"FlowEvent","name":"TeleportDone","details":"FltPath=\u0027\u0027"}
+{"utc":"2026-12-23T12:45:15.4402335+00:00","local":"20:45:15.440","elapsedMs":417002,"category":"Telemetry","name":"TelemetryChange","details":"Cam=12, SimTime=0.499 (adv=False), Disabled=False, Ground=True, Lat=47.5189, Lon=-122.2945, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:45:15.4709295+00:00","local":"20:45:15.470","elapsedMs":417032,"category":"SystemEvent","name":"SimStart","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:15.47126+00:00","local":"20:45:15.471","elapsedMs":417033,"category":"SystemEvent","name":"Sim","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:15.5023864+00:00","local":"20:45:15.502","elapsedMs":417064,"category":"Telemetry","name":"TelemetryChange","details":"Cam=12, SimTime=0.598 (adv=True), Disabled=False, Ground=True, Lat=47.5189, Lon=-122.2945, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:45:17.1593123+00:00","local":"20:45:17.159","elapsedMs":418721,"category":"SystemEventFilename","name":"AircraftLoaded","details":"File=\u0027c:\\msfs2024\\packages\\community\\official2024\\steam\\microsoft-aircraft-a320neo\\simobjects\\airplanes\\microsoft-a320neo\\presets\\inibuilds\\a20n\\config\\aircraft.cfg\u0027, Flags=0x0"}
+{"utc":"2026-12-23T12:45:18.5238221+00:00","local":"20:45:18.523","elapsedMs":420085,"category":"Telemetry","name":"TelemetryHeartbeat","details":"Cam=12, SimTime=3.616 (adv=True), Disabled=False, Ground=True, Lat=47.5189, Lon=-122.2945, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:45:21.528526+00:00","local":"20:45:21.528","elapsedMs":423090,"category":"Telemetry","name":"TelemetryHeartbeat","details":"Cam=12, SimTime=6.613 (adv=True), Disabled=False, Ground=True, Lat=47.5189, Lon=-122.2945, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:45:24.5319771+00:00","local":"20:45:24.531","elapsedMs":426093,"category":"Telemetry","name":"TelemetryHeartbeat","details":"Cam=12, SimTime=9.626 (adv=True), Disabled=False, Ground=True, Lat=47.5189, Lon=-122.2945, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:45:27.5524946+00:00","local":"20:45:27.552","elapsedMs":429114,"category":"Telemetry","name":"TelemetryHeartbeat","details":"Cam=12, SimTime=12.630 (adv=True), Disabled=False, Ground=True, Lat=47.5189, Lon=-122.2945, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:45:30.587603+00:00","local":"20:45:30.587","elapsedMs":432149,"category":"Telemetry","name":"TelemetryHeartbeat","details":"Cam=12, SimTime=15.670 (adv=True), Disabled=False, Ground=True, Lat=47.5189, Lon=-122.2945, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:45:34.1720768+00:00","local":"20:45:34.172","elapsedMs":435733,"category":"Telemetry","name":"TelemetryHeartbeat","details":"Cam=12, SimTime=19.230 (adv=True), Disabled=False, Ground=True, Lat=47.5189, Lon=-122.2945, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:45:37.2038834+00:00","local":"20:45:37.203","elapsedMs":438765,"category":"Telemetry","name":"TelemetryHeartbeat","details":"Cam=12, SimTime=22.286 (adv=True), Disabled=False, Ground=True, Lat=47.5189, Lon=-122.2945, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:45:37.3633801+00:00","local":"20:45:37.363","elapsedMs":438925,"category":"Input","name":"LeftClick","details":"Zone=OTHER, Norm=(0.641,0.952), Screen=(1026,952), Win=1600x1000"}
+{"utc":"2026-12-23T12:45:37.9569558+00:00","local":"20:45:37.956","elapsedMs":439518,"category":"Input","name":"LeftClick","details":"Zone=OTHER, Norm=(0.641,0.949), Screen=(1026,949), Win=1600x1000"}
+{"utc":"2026-12-23T12:45:40.2371941+00:00","local":"20:45:40.237","elapsedMs":441799,"category":"Telemetry","name":"TelemetryHeartbeat","details":"Cam=12, SimTime=25.314 (adv=True), Disabled=False, Ground=True, Lat=47.5189, Lon=-122.2945, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:45:40.9185449+00:00","local":"20:45:40.918","elapsedMs":442480,"category":"SystemEvent","name":"SimStop","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:40.9187188+00:00","local":"20:45:40.918","elapsedMs":442480,"category":"SystemEvent","name":"Sim","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:41.197439+00:00","local":"20:45:41.197","elapsedMs":442759,"category":"SystemEventFilename","name":"FlightLoaded","details":"File=\u0027C:\\Users\\Pilot\\AppData\\Roaming\\Microsoft Flight Simulator 2024\\MISSIONS\\Custom\\CustomFlight\\CustomFlight.FLT\u0027, Flags=0x0"}
+{"utc":"2026-12-23T12:45:41.2919711+00:00","local":"20:45:41.291","elapsedMs":442853,"category":"FlowEvent","name":"FltLoad","details":"FltPath=\u0027apron.flt\u0027"}
+{"utc":"2026-12-23T12:45:41.2922598+00:00","local":"20:45:41.292","elapsedMs":442854,"category":"FlowEvent","name":"FltLoaded","details":"FltPath=\u0027apron.flt\u0027"}
+{"utc":"2026-12-23T12:45:41.2927892+00:00","local":"20:45:41.292","elapsedMs":442854,"category":"FlowEvent","name":"FltLoad","details":"FltPath=\u0027CustomFlight.FLT\u0027"}
+{"utc":"2026-12-23T12:45:41.2934817+00:00","local":"20:45:41.293","elapsedMs":442855,"category":"FlowEvent","name":"FltLoaded","details":"FltPath=\u0027CustomFlight.FLT\u0027"}
+{"utc":"2026-12-23T12:45:41.293588+00:00","local":"20:45:41.293","elapsedMs":442855,"category":"FlowEvent","name":"TeleportStart","details":"FltPath=\u0027\u0027"}
+{"utc":"2026-12-23T12:45:41.2936881+00:00","local":"20:45:41.293","elapsedMs":442855,"category":"FlowEvent","name":"TeleportDone","details":"FltPath=\u0027\u0027"}
+{"utc":"2026-12-23T12:45:42.1204746+00:00","local":"20:45:42.120","elapsedMs":443682,"category":"Telemetry","name":"TelemetryChange","details":"Cam=35, SimTime=0.058 (adv=False), Disabled=False, Ground=True, Lat=27.9043, Lon=120.8426, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:45:42.2657637+00:00","local":"20:45:42.265","elapsedMs":443827,"category":"SystemEvent","name":"SimStart","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:42.308238+00:00","local":"20:45:42.308","elapsedMs":443870,"category":"SystemEvent","name":"Sim","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:42.3347753+00:00","local":"20:45:42.334","elapsedMs":443896,"category":"Telemetry","name":"TelemetryChange","details":"Cam=35, SimTime=0.269 (adv=True), Disabled=False, Ground=True, Lat=27.9043, Lon=120.8426, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:45:45.3075778+00:00","local":"20:45:45.307","elapsedMs":446869,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:45.3382035+00:00","local":"20:45:45.338","elapsedMs":446900,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:45.3384763+00:00","local":"20:45:45.338","elapsedMs":446900,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:45.3988744+00:00","local":"20:45:45.398","elapsedMs":446960,"category":"Telemetry","name":"TelemetryHeartbeat","details":"Cam=35, SimTime=3.296 (adv=True), Disabled=False, Ground=True, Lat=27.9043, Lon=120.8426, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:45:45.4302978+00:00","local":"20:45:45.430","elapsedMs":446992,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:45.6153883+00:00","local":"20:45:45.615","elapsedMs":447177,"category":"Telemetry","name":"TelemetryChange","details":"Cam=32, SimTime=3.522 (adv=True), Disabled=False, Ground=True, Lat=27.9043, Lon=120.8426, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:45:46.0490097+00:00","local":"20:45:46.048","elapsedMs":447610,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:46.0799755+00:00","local":"20:45:46.079","elapsedMs":447641,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:46.1106197+00:00","local":"20:45:46.110","elapsedMs":447672,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:46.1109925+00:00","local":"20:45:46.110","elapsedMs":447672,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:46.1723535+00:00","local":"20:45:46.172","elapsedMs":447734,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:46.1727961+00:00","local":"20:45:46.172","elapsedMs":447734,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:46.2026736+00:00","local":"20:45:46.202","elapsedMs":447764,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:46.233325+00:00","local":"20:45:46.233","elapsedMs":447795,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:46.2336595+00:00","local":"20:45:46.233","elapsedMs":447795,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:46.2951113+00:00","local":"20:45:46.295","elapsedMs":447856,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:46.6059309+00:00","local":"20:45:46.605","elapsedMs":448167,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:46.6061157+00:00","local":"20:45:46.606","elapsedMs":448167,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:46.729877+00:00","local":"20:45:46.729","elapsedMs":448291,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:46.7607286+00:00","local":"20:45:46.760","elapsedMs":448322,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:46.8544684+00:00","local":"20:45:46.854","elapsedMs":448416,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:46.8546257+00:00","local":"20:45:46.854","elapsedMs":448416,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:46.8852591+00:00","local":"20:45:46.885","elapsedMs":448447,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:46.8856052+00:00","local":"20:45:46.885","elapsedMs":448447,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:46.9476372+00:00","local":"20:45:46.947","elapsedMs":448509,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:47.0107886+00:00","local":"20:45:47.010","elapsedMs":448572,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:47.6922197+00:00","local":"20:45:47.692","elapsedMs":449254,"category":"SystemEventFilename","name":"AircraftLoaded","details":"File=\u0027c:\\msfs2024\\packages\\community\\official2024\\steam\\microsoft-aircraft-a320neo\\simobjects\\airplanes\\microsoft-a320neo\\presets\\inibuilds\\a20n\\config\\aircraft.cfg\u0027, Flags=0x0"}
+{"utc":"2026-12-23T12:45:48.3734468+00:00","local":"20:45:48.373","elapsedMs":449935,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:48.4347604+00:00","local":"20:45:48.434","elapsedMs":449996,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:48.6206564+00:00","local":"20:45:48.620","elapsedMs":450182,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:48.6521555+00:00","local":"20:45:48.652","elapsedMs":450213,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:48.6836398+00:00","local":"20:45:48.683","elapsedMs":450245,"category":"Telemetry","name":"TelemetryHeartbeat","details":"Cam=32, SimTime=6.367 (adv=True), Disabled=False, Ground=True, Lat=27.9043, Lon=120.8426, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:45:48.7281038+00:00","local":"20:45:48.728","elapsedMs":450289,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:48.7283224+00:00","local":"20:45:48.728","elapsedMs":450290,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:48.7911309+00:00","local":"20:45:48.791","elapsedMs":450352,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:48.8222126+00:00","local":"20:45:48.822","elapsedMs":450384,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:48.8526988+00:00","local":"20:45:48.852","elapsedMs":450414,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:48.8833192+00:00","local":"20:45:48.883","elapsedMs":450445,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:49.1332873+00:00","local":"20:45:49.133","elapsedMs":450695,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:49.2887651+00:00","local":"20:45:49.288","elapsedMs":450850,"category":"Telemetry","name":"TelemetryChange","details":"Cam=32, SimTime=6.748 (adv=False), Disabled=False, Ground=True, Lat=27.9043, Lon=120.8426, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:45:49.3811135+00:00","local":"20:45:49.381","elapsedMs":450942,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:49.3821005+00:00","local":"20:45:49.382","elapsedMs":450943,"category":"Telemetry","name":"TelemetryChange","details":"Cam=32, SimTime=6.761 (adv=True), Disabled=False, Ground=True, Lat=27.9043, Lon=120.8426, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:45:49.5049522+00:00","local":"20:45:49.504","elapsedMs":451066,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:49.5664543+00:00","local":"20:45:49.566","elapsedMs":451128,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:49.8161247+00:00","local":"20:45:49.816","elapsedMs":451377,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:49.8470387+00:00","local":"20:45:49.847","elapsedMs":451408,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:49.9092364+00:00","local":"20:45:49.909","elapsedMs":451471,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:49.9097162+00:00","local":"20:45:49.909","elapsedMs":451471,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:50.0325565+00:00","local":"20:45:50.032","elapsedMs":451594,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:50.0636574+00:00","local":"20:45:50.063","elapsedMs":451625,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:50.1899548+00:00","local":"20:45:50.189","elapsedMs":451751,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:50.1905347+00:00","local":"20:45:50.190","elapsedMs":451752,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:50.9922274+00:00","local":"20:45:50.992","elapsedMs":452554,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:51.0230805+00:00","local":"20:45:51.023","elapsedMs":452584,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:51.0538118+00:00","local":"20:45:51.053","elapsedMs":452615,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:51.0844933+00:00","local":"20:45:51.084","elapsedMs":452646,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:51.1776832+00:00","local":"20:45:51.177","elapsedMs":452739,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:51.2085396+00:00","local":"20:45:51.208","elapsedMs":452770,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:51.2708096+00:00","local":"20:45:51.270","elapsedMs":452832,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:51.3020466+00:00","local":"20:45:51.302","elapsedMs":452863,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:51.3632764+00:00","local":"20:45:51.363","elapsedMs":452925,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:51.3634623+00:00","local":"20:45:51.363","elapsedMs":452925,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:52.4178097+00:00","local":"20:45:52.417","elapsedMs":453979,"category":"Telemetry","name":"TelemetryHeartbeat","details":"Cam=32, SimTime=9.646 (adv=True), Disabled=False, Ground=True, Lat=27.9043, Lon=120.8426, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:45:52.63348+00:00","local":"20:45:52.633","elapsedMs":454195,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:52.6650462+00:00","local":"20:45:52.665","elapsedMs":454226,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:52.6967517+00:00","local":"20:45:52.696","elapsedMs":454258,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:52.7264988+00:00","local":"20:45:52.726","elapsedMs":454288,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:52.758244+00:00","local":"20:45:52.758","elapsedMs":454320,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:52.7883854+00:00","local":"20:45:52.788","elapsedMs":454350,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:52.8193567+00:00","local":"20:45:52.819","elapsedMs":454381,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:52.8505673+00:00","local":"20:45:52.850","elapsedMs":454412,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:53.0373423+00:00","local":"20:45:53.037","elapsedMs":454599,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:53.0681821+00:00","local":"20:45:53.068","elapsedMs":454630,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:53.2866383+00:00","local":"20:45:53.286","elapsedMs":454848,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:53.286844+00:00","local":"20:45:53.286","elapsedMs":454848,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:53.318282+00:00","local":"20:45:53.318","elapsedMs":454880,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:53.3485583+00:00","local":"20:45:53.348","elapsedMs":454910,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:53.5974556+00:00","local":"20:45:53.597","elapsedMs":455159,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:53.628236+00:00","local":"20:45:53.628","elapsedMs":455190,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:53.6588861+00:00","local":"20:45:53.658","elapsedMs":455220,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:53.6905543+00:00","local":"20:45:53.690","elapsedMs":455252,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:53.7521626+00:00","local":"20:45:53.752","elapsedMs":455314,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:53.7523818+00:00","local":"20:45:53.752","elapsedMs":455314,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:53.8140776+00:00","local":"20:45:53.814","elapsedMs":455375,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:53.8143045+00:00","local":"20:45:53.814","elapsedMs":455376,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:53.8466899+00:00","local":"20:45:53.846","elapsedMs":455408,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:53.8771063+00:00","local":"20:45:53.877","elapsedMs":455438,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:53.9697883+00:00","local":"20:45:53.969","elapsedMs":455531,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:54.0010597+00:00","local":"20:45:54.000","elapsedMs":455562,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:54.0926111+00:00","local":"20:45:54.092","elapsedMs":455654,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:54.0928617+00:00","local":"20:45:54.092","elapsedMs":455654,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:54.1878928+00:00","local":"20:45:54.187","elapsedMs":455749,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:54.2186141+00:00","local":"20:45:54.218","elapsedMs":455780,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:54.2487566+00:00","local":"20:45:54.248","elapsedMs":455810,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:54.2800731+00:00","local":"20:45:54.280","elapsedMs":455841,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:54.4972669+00:00","local":"20:45:54.497","elapsedMs":456059,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:54.4974414+00:00","local":"20:45:54.497","elapsedMs":456059,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:54.5588409+00:00","local":"20:45:54.558","elapsedMs":456120,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:54.5898538+00:00","local":"20:45:54.589","elapsedMs":456151,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:54.6201859+00:00","local":"20:45:54.620","elapsedMs":456182,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:54.6204165+00:00","local":"20:45:54.620","elapsedMs":456182,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:54.6510101+00:00","local":"20:45:54.650","elapsedMs":456212,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:54.7121828+00:00","local":"20:45:54.712","elapsedMs":456274,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:55.4279873+00:00","local":"20:45:55.427","elapsedMs":456989,"category":"Telemetry","name":"TelemetryHeartbeat","details":"Cam=32, SimTime=12.340 (adv=True), Disabled=False, Ground=True, Lat=27.9043, Lon=120.8426, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:45:55.7087488+00:00","local":"20:45:55.708","elapsedMs":457270,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:55.7092034+00:00","local":"20:45:55.709","elapsedMs":457271,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:56.6329155+00:00","local":"20:45:56.632","elapsedMs":458194,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:45:56.7267502+00:00","local":"20:45:56.726","elapsedMs":458288,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:45:58.4742534+00:00","local":"20:45:58.474","elapsedMs":460036,"category":"Telemetry","name":"TelemetryHeartbeat","details":"Cam=32, SimTime=15.314 (adv=True), Disabled=False, Ground=True, Lat=27.9043, Lon=120.8426, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:46:01.5464072+00:00","local":"20:46:01.546","elapsedMs":463108,"category":"Telemetry","name":"TelemetryHeartbeat","details":"Cam=32, SimTime=18.388 (adv=True), Disabled=False, Ground=True, Lat=27.9043, Lon=120.8426, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:46:02.7518935+00:00","local":"20:46:02.751","elapsedMs":464313,"category":"Telemetry","name":"TelemetryChange","details":"Cam=30, SimTime=19.608 (adv=True), Disabled=False, Ground=True, Lat=27.9043, Lon=120.8426, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:46:06.0066284+00:00","local":"20:46:06.006","elapsedMs":467568,"category":"Telemetry","name":"TelemetryHeartbeat","details":"Cam=30, SimTime=22.831 (adv=True), Disabled=False, Ground=True, Lat=27.9043, Lon=120.8426, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:46:09.4149483+00:00","local":"20:46:09.414","elapsedMs":470976,"category":"FlowEvent","name":"FlightStart","details":"FltPath=\u0027\u0027"}
+{"utc":"2026-12-23T12:46:09.4156428+00:00","local":"20:46:09.415","elapsedMs":470977,"category":"FlowEvent","name":"FltLoad","details":"FltPath=\u0027apron.flt\u0027"}
+{"utc":"2026-12-23T12:46:09.4157557+00:00","local":"20:46:09.415","elapsedMs":470977,"category":"FlowEvent","name":"FltLoaded","details":"FltPath=\u0027apron.flt\u0027"}
+{"utc":"2026-12-23T12:46:09.4159105+00:00","local":"20:46:09.415","elapsedMs":470977,"category":"FlowEvent","name":"RtcStart","details":"FltPath=\u0027\u0027"}
+{"utc":"2026-12-23T12:46:09.5707555+00:00","local":"20:46:09.570","elapsedMs":471132,"category":"Telemetry","name":"TelemetryHeartbeat","details":"Cam=30, SimTime=26.399 (adv=True), Disabled=False, Ground=True, Lat=27.9043, Lon=120.8426, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:46:10.7779235+00:00","local":"20:46:10.777","elapsedMs":472339,"category":"FlowEvent","name":"RtcEnd","details":"FltPath=\u0027\u0027"}
+{"utc":"2026-12-23T12:46:12.7343605+00:00","local":"20:46:12.734","elapsedMs":474296,"category":"SystemEvent","name":"PauseEx1","details":"Data=8 (0x8)"}
+{"utc":"2026-12-23T12:46:13.1041736+00:00","local":"20:46:13.104","elapsedMs":474666,"category":"Telemetry","name":"TelemetryHeartbeat","details":"Cam=30, SimTime=29.375 (adv=True), Disabled=False, Ground=True, Lat=27.9043, Lon=120.8426, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:46:13.86112+00:00","local":"20:46:13.861","elapsedMs":475422,"category":"Telemetry","name":"TelemetryChange","details":"Cam=30, SimTime=29.375 (adv=False), Disabled=False, Ground=True, Lat=27.9043, Lon=120.8426, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:46:16.3109852+00:00","local":"20:46:16.310","elapsedMs":477872,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:46:16.9631949+00:00","local":"20:46:16.963","elapsedMs":478525,"category":"Telemetry","name":"TelemetryChange","details":"Cam=30, SimTime=29.956 (adv=True), Disabled=False, Ground=True, Lat=27.9043, Lon=120.8426, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:46:18.1721591+00:00","local":"20:46:18.172","elapsedMs":479734,"category":"SystemEvent","name":"View","details":"Data=2 (0x2)"}
+{"utc":"2026-12-23T12:46:18.2340481+00:00","local":"20:46:18.234","elapsedMs":479795,"category":"Telemetry","name":"TelemetryChange","details":"Cam=2, SimTime=31.375 (adv=True), Disabled=False, Ground=True, Lat=27.9043, Lon=120.8426, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:46:18.9777613+00:00","local":"20:46:18.977","elapsedMs":480539,"category":"SystemEvent","name":"View","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:46:19.0396509+00:00","local":"20:46:19.039","elapsedMs":480601,"category":"Telemetry","name":"TelemetryChange","details":"Cam=3, SimTime=32.205 (adv=True), Disabled=False, Ground=True, Lat=27.9043, Lon=120.8426, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:46:20.2502078+00:00","local":"20:46:20.250","elapsedMs":481812,"category":"SystemEvent","name":"PauseEx1","details":"Data=8 (0x8)"}
+{"utc":"2026-12-23T12:46:20.5031937+00:00","local":"20:46:20.503","elapsedMs":482065,"category":"Telemetry","name":"TelemetryChange","details":"Cam=29, SimTime=33.340 (adv=False), Disabled=False, Ground=True, Lat=27.9043, Lon=120.8426, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:46:21.0307432+00:00","local":"20:46:21.030","elapsedMs":482592,"category":"Telemetry","name":"TelemetryChange","details":"Cam=34, SimTime=33.340 (adv=False), Disabled=False, Ground=True, Lat=27.9043, Lon=120.8426, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:46:22.1186422+00:00","local":"20:46:22.118","elapsedMs":483680,"category":"FlowEvent","name":"FlightEnd","details":"FltPath=\u0027\u0027"}
+{"utc":"2026-12-23T12:46:22.6169341+00:00","local":"20:46:22.616","elapsedMs":484178,"category":"Telemetry","name":"TelemetryChange","details":"Cam=35, SimTime=33.340 (adv=False), Disabled=False, Ground=True, Lat=27.9043, Lon=120.8426, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:46:23.2982203+00:00","local":"20:46:23.298","elapsedMs":484860,"category":"Telemetry","name":"TelemetryChange","details":"Cam=12, SimTime=33.340 (adv=False), Disabled=False, Ground=True, Lat=27.9043, Lon=120.8426, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:46:25.9652007+00:00","local":"20:46:25.965","elapsedMs":487527,"category":"SystemEvent","name":"SimStop","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:46:25.9654113+00:00","local":"20:46:25.965","elapsedMs":487527,"category":"SystemEvent","name":"Sim","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:46:26.2753025+00:00","local":"20:46:26.275","elapsedMs":487837,"category":"SystemEventFilename","name":"FlightLoaded","details":"File=\u0027C:\\Users\\Pilot\\AppData\\Roaming\\Microsoft Flight Simulator 2024\\MISSIONS\\Custom\\CustomFlight\\CustomFlight.FLT\u0027, Flags=0x0"}
+{"utc":"2026-12-23T12:46:26.3373988+00:00","local":"20:46:26.337","elapsedMs":487899,"category":"FlowEvent","name":"FltLoad","details":"FltPath=\u0027runway.flt\u0027"}
+{"utc":"2026-12-23T12:46:26.3491756+00:00","local":"20:46:26.349","elapsedMs":487910,"category":"FlowEvent","name":"FltLoaded","details":"FltPath=\u0027runway.flt\u0027"}
+{"utc":"2026-12-23T12:46:26.3507409+00:00","local":"20:46:26.350","elapsedMs":487912,"category":"FlowEvent","name":"FltLoad","details":"FltPath=\u0027CustomFlight.FLT\u0027"}
+{"utc":"2026-12-23T12:46:26.3510069+00:00","local":"20:46:26.351","elapsedMs":487912,"category":"FlowEvent","name":"FltLoaded","details":"FltPath=\u0027CustomFlight.FLT\u0027"}
+{"utc":"2026-12-23T12:46:26.3511049+00:00","local":"20:46:26.351","elapsedMs":487912,"category":"FlowEvent","name":"TeleportStart","details":"FltPath=\u0027\u0027"}
+{"utc":"2026-12-23T12:46:26.351202+00:00","local":"20:46:26.351","elapsedMs":487913,"category":"FlowEvent","name":"TeleportDone","details":"FltPath=\u0027\u0027"}
+{"utc":"2026-12-23T12:46:27.0341305+00:00","local":"20:46:27.034","elapsedMs":488595,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:46:27.1360413+00:00","local":"20:46:27.136","elapsedMs":488697,"category":"Telemetry","name":"TelemetryChange","details":"Cam=32, SimTime=0.085 (adv=False), Disabled=False, Ground=True, Lat=27.8968, Lon=120.8451, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:46:27.1721786+00:00","local":"20:46:27.172","elapsedMs":488734,"category":"SystemEvent","name":"SimStart","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:46:27.1724394+00:00","local":"20:46:27.172","elapsedMs":488734,"category":"SystemEvent","name":"Sim","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:46:27.26609+00:00","local":"20:46:27.266","elapsedMs":488827,"category":"Telemetry","name":"TelemetryChange","details":"Cam=32, SimTime=0.244 (adv=True), Disabled=False, Ground=True, Lat=27.8968, Lon=120.8451, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:46:29.7144053+00:00","local":"20:46:29.714","elapsedMs":491276,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:46:29.8073912+00:00","local":"20:46:29.807","elapsedMs":491369,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:46:30.3354408+00:00","local":"20:46:30.335","elapsedMs":491897,"category":"Telemetry","name":"TelemetryHeartbeat","details":"Cam=32, SimTime=3.240 (adv=True), Disabled=False, Ground=True, Lat=27.8968, Lon=120.8451, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:46:31.5500784+00:00","local":"20:46:31.550","elapsedMs":493111,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:46:31.5515123+00:00","local":"20:46:31.551","elapsedMs":493113,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:46:32.2645602+00:00","local":"20:46:32.264","elapsedMs":493826,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:46:32.2949325+00:00","local":"20:46:32.294","elapsedMs":493856,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:46:32.2961573+00:00","local":"20:46:32.296","elapsedMs":493857,"category":"SystemEventFilename","name":"AircraftLoaded","details":"File=\u0027c:\\msfs2024\\packages\\community\\official2024\\steam\\microsoft-aircraft-a320neo\\simobjects\\airplanes\\microsoft-a320neo\\presets\\inibuilds\\a20n\\config\\aircraft.cfg\u0027, Flags=0x0"}
+{"utc":"2026-12-23T12:46:32.4505763+00:00","local":"20:46:32.450","elapsedMs":494012,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:46:32.4808641+00:00","local":"20:46:32.480","elapsedMs":494042,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:46:33.440801+00:00","local":"20:46:33.440","elapsedMs":495002,"category":"Telemetry","name":"TelemetryHeartbeat","details":"Cam=32, SimTime=6.303 (adv=True), Disabled=False, Ground=True, Lat=27.8968, Lon=120.8451, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:46:33.5342149+00:00","local":"20:46:33.534","elapsedMs":495096,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:46:33.566498+00:00","local":"20:46:33.566","elapsedMs":495128,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:46:33.7218232+00:00","local":"20:46:33.721","elapsedMs":495283,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:46:33.722067+00:00","local":"20:46:33.722","elapsedMs":495283,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:46:35.2493694+00:00","local":"20:46:35.249","elapsedMs":496811,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:46:35.2496236+00:00","local":"20:46:35.249","elapsedMs":496811,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:46:36.1842955+00:00","local":"20:46:36.184","elapsedMs":497746,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:46:36.2151719+00:00","local":"20:46:36.215","elapsedMs":497777,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:46:36.2747878+00:00","local":"20:46:36.274","elapsedMs":497836,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:46:36.3064441+00:00","local":"20:46:36.306","elapsedMs":497868,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:46:36.4916152+00:00","local":"20:46:36.491","elapsedMs":498053,"category":"Telemetry","name":"TelemetryHeartbeat","details":"Cam=32, SimTime=9.288 (adv=True), Disabled=False, Ground=True, Lat=27.8968, Lon=120.8451, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:46:36.9862577+00:00","local":"20:46:36.986","elapsedMs":498548,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:46:37.017017+00:00","local":"20:46:37.017","elapsedMs":498578,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:46:37.0172406+00:00","local":"20:46:37.017","elapsedMs":498579,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:46:37.0479361+00:00","local":"20:46:37.047","elapsedMs":498609,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:46:37.8843574+00:00","local":"20:46:37.884","elapsedMs":499446,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:46:37.9152962+00:00","local":"20:46:37.915","elapsedMs":499477,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:46:38.7210537+00:00","local":"20:46:38.721","elapsedMs":500282,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:46:38.8146538+00:00","local":"20:46:38.814","elapsedMs":500376,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:46:38.8452549+00:00","local":"20:46:38.845","elapsedMs":500407,"category":"Telemetry","name":"TelemetryChange","details":"Cam=30, SimTime=11.561 (adv=True), Disabled=False, Ground=True, Lat=27.8968, Lon=120.8451, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:46:42.1007908+00:00","local":"20:46:42.100","elapsedMs":503662,"category":"Telemetry","name":"TelemetryHeartbeat","details":"Cam=30, SimTime=14.479 (adv=True), Disabled=False, Ground=True, Lat=27.8968, Lon=120.8451, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:46:45.4132227+00:00","local":"20:46:45.413","elapsedMs":506975,"category":"FlowEvent","name":"FlightStart","details":"FltPath=\u0027\u0027"}
+{"utc":"2026-12-23T12:46:45.4134393+00:00","local":"20:46:45.413","elapsedMs":506975,"category":"FlowEvent","name":"FltLoad","details":"FltPath=\u0027taxi.flt\u0027"}
+{"utc":"2026-12-23T12:46:45.4134997+00:00","local":"20:46:45.413","elapsedMs":506975,"category":"FlowEvent","name":"FltLoaded","details":"FltPath=\u0027taxi.flt\u0027"}
+{"utc":"2026-12-23T12:46:45.4136202+00:00","local":"20:46:45.413","elapsedMs":506975,"category":"FlowEvent","name":"RtcStart","details":"FltPath=\u0027\u0027"}
+{"utc":"2026-12-23T12:46:45.5071408+00:00","local":"20:46:45.507","elapsedMs":507068,"category":"Telemetry","name":"TelemetryChange","details":"Cam=16, SimTime=18.151 (adv=True), Disabled=False, Ground=True, Lat=27.8968, Lon=120.8451, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:46:45.6633929+00:00","local":"20:46:45.663","elapsedMs":507225,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:46:45.8176763+00:00","local":"20:46:45.817","elapsedMs":507379,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:46:46.8592295+00:00","local":"20:46:46.859","elapsedMs":508421,"category":"FlowEvent","name":"TeleportStart","details":"FltPath=\u0027\u0027"}
+{"utc":"2026-12-23T12:46:46.8596691+00:00","local":"20:46:46.859","elapsedMs":508421,"category":"FlowEvent","name":"TeleportDone","details":"FltPath=\u0027\u0027"}
+{"utc":"2026-12-23T12:46:46.8597845+00:00","local":"20:46:46.859","elapsedMs":508421,"category":"FlowEvent","name":"FltLoad","details":"FltPath=\u0027runway.flt\u0027"}
+{"utc":"2026-12-23T12:46:46.860186+00:00","local":"20:46:46.860","elapsedMs":508422,"category":"FlowEvent","name":"FltLoaded","details":"FltPath=\u0027runway.flt\u0027"}
+{"utc":"2026-12-23T12:46:46.8604614+00:00","local":"20:46:46.860","elapsedMs":508422,"category":"FlowEvent","name":"RtcEnd","details":"FltPath=\u0027\u0027"}
+{"utc":"2026-12-23T12:46:46.9824735+00:00","local":"20:46:46.982","elapsedMs":508544,"category":"SystemEvent","name":"PauseEx1","details":"Data=1 (0x1)"}
+{"utc":"2026-12-23T12:46:46.9826636+00:00","local":"20:46:46.982","elapsedMs":508544,"category":"Telemetry","name":"TelemetryChange","details":"Cam=3, SimTime=19.346 (adv=True), Disabled=False, Ground=True, Lat=27.8965, Lon=120.8449, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:46:47.0762932+00:00","local":"20:46:47.076","elapsedMs":508638,"category":"SystemEvent","name":"PauseEx1","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:46:49.5819196+00:00","local":"20:46:49.581","elapsedMs":511143,"category":"SystemEvent","name":"PauseEx1","details":"Data=8 (0x8)"}
+{"utc":"2026-12-23T12:46:50.265258+00:00","local":"20:46:50.265","elapsedMs":511827,"category":"Telemetry","name":"TelemetryChange","details":"Cam=3, SimTime=21.962 (adv=False), Disabled=False, Ground=True, Lat=27.8965, Lon=120.8449, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:46:52.2093941+00:00","local":"20:46:52.209","elapsedMs":513771,"category":"FlowEvent","name":"FlightEnd","details":"FltPath=\u0027\u0027"}
+{"utc":"2026-12-23T12:46:52.6425077+00:00","local":"20:46:52.642","elapsedMs":514204,"category":"Telemetry","name":"TelemetryChange","details":"Cam=35, SimTime=21.962 (adv=False), Disabled=False, Ground=True, Lat=27.8965, Lon=120.8449, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:46:55.6600512+00:00","local":"20:46:55.660","elapsedMs":517221,"category":"Telemetry","name":"TelemetryHeartbeat","details":"Cam=35, SimTime=21.962 (adv=False), Disabled=False, Ground=True, Lat=27.8965, Lon=120.8449, Title=\u0027A320neo V2\u0027"}
+{"utc":"2026-12-23T12:46:59.6510246+00:00","local":"20:46:59.651","elapsedMs":521212,"category":"SystemEvent","name":"SimStop","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:46:59.6512444+00:00","local":"20:46:59.651","elapsedMs":521213,"category":"SystemEvent","name":"Sim","details":"Data=0 (0x0)"}
+{"utc":"2026-12-23T12:47:00.0207854+00:00","local":"20:47:00.020","elapsedMs":521582,"category":"SimConnect","name":"QUIT","details":"Simulator signaled quit."}
+{"utc":"2026-12-23T12:47:00.1300681+00:00","local":"20:47:00.130","elapsedMs":521691,"category":"Connection","name":"Disconnected","details":"Simulator QUIT"}
